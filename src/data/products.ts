@@ -7,7 +7,6 @@ export const products: Product[] = [
   { id: 5, name: "คุกกี้", price: 20, image: "/products/Cookies pcs.png", category: "bakery" },
   { id: 7, name: "ฟอคคาเซีย", price: 50, image: "/products/Foccacia.png", category: "bread" },
   { id: 9, name: "สโคนเซ็ต", price: 200, image: "/products/Scone Set.png", category: "bakery" },
-  { id: 20, name: "Sourdough (แผ่น)", price: 50, image: "/products/Sourdough.png", category: "bread" },
   { id: 31, name: "Apple Rose Pie", price: 50, image: "/products/Apple Rose Pie.png", category: "bakery" },
 
 
