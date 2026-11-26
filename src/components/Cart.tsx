@@ -36,6 +36,15 @@ export default function Cart({
     0
   );
 
+  function getItemTotal(item: CartItem) {
+    if (item.product.id === 5) {
+      const sets = Math.floor(item.quantity / 3);
+      const remaining = item.quantity % 3;
+      return sets * 55 + remaining * item.product.price;
+    }
+    return item.product.price * item.quantity;
+  }
+
   return (
     <aside className="rounded-3xl bg-white p-6 shadow">
       <div className="mb-5 flex items-center justify-between">
@@ -71,8 +80,13 @@ export default function Cart({
                     </p>
 
                     <p className="mt-1 text-2xl font-bold text-teal-600">
-                      ฿{item.product.price * item.quantity}
+                      ฿{getItemTotal(item)}
                     </p>
+                    {item.product.id === 5 && item.quantity >= 3 && (
+                      <p className="mt-1 text-xs font-medium text-green-600">
+                        โปรคุกกี้ 3 ชิ้น 55 บาท
+                      </p>
+                    )}
                   </div>
 
                   <button

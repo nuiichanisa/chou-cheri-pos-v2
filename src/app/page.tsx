@@ -93,8 +93,18 @@ export default function Home() {
     setDiscountEnabled(false);
   }
 
+  // คุกกี้ ID 5: ครบทุก 3 ชิ้นคิด 55 บาท เศษคิดชิ้นละ 20 บาท
+  function getItemTotal(item: CartItem) {
+    if (item.product.id === 5) {
+      const sets = Math.floor(item.quantity / 3);
+      const remaining = item.quantity % 3;
+      return sets * 55 + remaining * item.product.price;
+    }
+    return item.product.price * item.quantity;
+  }
+
   const subtotal = cart.reduce(
-    (sum, item) => sum + item.product.price * item.quantity,
+    (sum, item) => sum + getItemTotal(item),
     0
   );
 
@@ -116,7 +126,8 @@ export default function Home() {
       items: cart.map((item) => ({
         productId: item.product.id,
         name: item.product.name,
-        price: item.product.price,
+        // เก็บราคาเฉลี่ยต่อชิ้นตามยอดจริง เพื่อให้ประวัติขายรวมตรงกับยอดโปร
+        price: getItemTotal(item) / item.quantity,
         quantity: item.quantity,
       })),
     });
