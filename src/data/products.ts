@@ -15,7 +15,7 @@ export const products: Product[] = [
   { id: 46, name: "Butter Cookies L", price: 30, image: "/products/butter cookies L.png", category: "bakery" },
   { id: 48, name: "Pannacotta", price: 60, image: "/products/Pannacotta.png", category: "bakery" },
   { id: 55, name: "เยลลี่ผลไม้", price: 40, image: "/products/เยลลี่ผลไม้.png", category: "bakery" },
-  { id: 49, name: "ลืมกลืน", price: 40, image: "/products/ลืมกลืน.png", category: "bakery" },
+  { id: 49, name: "ลืมกลืน", price: 50, image: "/products/ลืมกลืน.png", category: "bakery" },
   { id: 50, name: "Lychee Soda", price: 70, image: "/products/lychee soda.png", category: "drink" },
   { id: 51, name: "Pepsi", price: 30, image: "/products/pepsi.png", category: "drink" },
   { id: 52, name: "Red Soda", price: 60, image: "/products/redsoda.png", category: "drink" },
