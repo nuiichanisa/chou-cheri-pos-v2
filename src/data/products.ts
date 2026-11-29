@@ -8,9 +8,9 @@ export const products: Product[] = [
   { id: 5, name: "คุกกี้", price: 20, image: "/products/Cookies pcs.png", category: "bakery" },
   { id: 7, name: "ฟอคคาเซีย", price: 50, image: "/products/Foccacia.png", category: "bread" },
   { id: 9, name: "สโคนเซ็ต", price: 200, image: "/products/Scone Set.png", category: "bakery" },
+  { id: 31, name: "พายแอปเปิ้ล", price: 45, image: "/products/Apple Rose Pie.png", category: "bakery" },
   { id: 27, name: "เปียกปูนใบเตยกะทิสด", price: 50, image: "/products/เปียกปูนใบเตยกะทิสด.png", category: "bakery" },
   { id: 29, name: "เต้าส่วน", price: 50, image: "/products/เต้าส่วน.png", category: "bakery" },
-  { id: 31, name: "พายแอปเปิ้ล", price: 45, image: "/products/Apple Rose Pie.png", category: "bakery" },
   { id: 45, name: "ขนมชั้น", price: 50, image: "/products/ขนมชั้น.png", category: "bakery" },
   { id: 49, name: "ขนมลืมกลืน", price: 50, image: "/products/ลืมกลืน.png", category: "bakery" },
 ];
